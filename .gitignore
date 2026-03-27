@@ -1,0 +1,14 @@
+*.pyc
+__pycache__/
+.env
+/\.venv/
+/documents/
+/faiss_index/
+
+# Runtime-generated conversation/session artifacts
+memory/session/
+memory/**/session-*.json
+memory/**/session_*.json
+
+# Keep the stable historical store (if it exists); everything else in memory is generated.
+!memory/historical_conversation_store.json

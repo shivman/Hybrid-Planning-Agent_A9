@@ -1,0 +1,52 @@
+[
+  {
+    "id": "H1",
+    "name": "Prefer exact tool names",
+    "instruction": "Never call a tool that is not present in the current tool catalog."
+  },
+  {
+    "id": "H2",
+    "name": "Single-step sufficiency",
+    "instruction": "If one tool can fully answer the query, stop after one call and return FINAL_ANSWER."
+  },
+  {
+    "id": "H3",
+    "name": "Structured-result parsing",
+    "instruction": "Parse structured tool outputs before composing the response."
+  },
+  {
+    "id": "H4",
+    "name": "Retry with alternative server",
+    "instruction": "If a tool fails, avoid repeating it immediately and prefer a semantically similar tool from another server."
+  },
+  {
+    "id": "H5",
+    "name": "Use memory before re-fetch",
+    "instruction": "When the user asks follow-up or repeat requests, use recent memory outputs before external calls."
+  },
+  {
+    "id": "H6",
+    "name": "Defer summarization",
+    "instruction": "If a tool returns long raw text or document content, return FURTHER_PROCESSING_REQUIRED instead of raw FINAL_ANSWER."
+  },
+  {
+    "id": "H7",
+    "name": "Keep arguments minimal",
+    "instruction": "Only send required fields and preserve exact schema from the tool signature."
+  },
+  {
+    "id": "H8",
+    "name": "Avoid hallucinated fallbacks",
+    "instruction": "Do not invent backup tools. If none exists, return a clear constrained failure."
+  },
+  {
+    "id": "H9",
+    "name": "Respect current user scope",
+    "instruction": "Do not broaden the task; answer the requested scope first."
+  },
+  {
+    "id": "H10",
+    "name": "Safety and policy guard",
+    "instruction": "If the request is unsafe or policy-sensitive, avoid tool calls and respond safely."
+  }
+]
